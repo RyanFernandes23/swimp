@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# TypeScript build output
+tsc.out/
+*.tsbuildinfo
+
+# Vite / environment
+vite.log
+vite2.log
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs/
+*.log
+
+# Test / coverage
+coverage/
+*.lcov
+
+# MCP / debugging artifacts
+.playwright-mcp/
+
+# Scratch screenshots & dev snapshots at repo root only
+/*.png
+/*.yml
+
+# Logbook / debug scratch
+unpolished_html/
